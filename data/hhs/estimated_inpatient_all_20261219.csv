@@ -1,0 +1,6 @@
+{
+  "code": "healthdata.endpoint.retired",
+  "error": true,
+  "message": "This legacy HealthData.gov URL no longer serves data. Visit https://healthdata.hhs.gov/ for migration guidance and links to current data.",
+  "status": 404
+}
